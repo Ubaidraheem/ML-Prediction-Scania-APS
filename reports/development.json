@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "development_rows": 12000,
+  "comparison": [
+    {
+      "model": "logistic_regression",
+      "threshold": 0.327013306676129,
+      "tp": 186,
+      "fp": 423,
+      "fn": 14,
+      "tn": 11377,
+      "cost": 11230,
+      "flagged_pct": 5.075,
+      "average_precision": 0.7153281649508962,
+      "cost_at_0_5": 12530
+    },
+    {
+      "model": "gradient_boosted_trees",
+      "threshold": 0.33214459113983436,
+      "tp": 190,
+      "fp": 271,
+      "fn": 10,
+      "tn": 11529,
+      "cost": 7710,
+      "flagged_pct": 3.841666666666667,
+      "average_precision": 0.8428266575345491,
+      "cost_at_0_5": 10540
+    },
+    {
+      "model": "keras_mlp",
+      "threshold": 0.07455632090568542,
+      "tp": 182,
+      "fp": 459,
+      "fn": 18,
+      "tn": 11341,
+      "cost": 13590,
+      "flagged_pct": 5.341666666666667,
+      "average_precision": 0.7533146752647716,
+      "cost_at_0_5": 17100
+    },
+    {
+      "model": "flag_every_record",
+      "threshold": null,
+      "tp": 200,
+      "fp": 11800,
+      "fn": 0,
+      "tn": 0,
+      "cost": 118000,
+      "flagged_pct": 100.0,
+      "average_precision": null,
+      "cost_at_0_5": null
+    },
+    {
+      "model": "flag_no_records",
+      "threshold": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 200,
+      "tn": 11800,
+      "cost": 100000,
+      "flagged_pct": 0.0,
+      "average_precision": null,
+      "cost_at_0_5": null
+    }
+  ]
+}

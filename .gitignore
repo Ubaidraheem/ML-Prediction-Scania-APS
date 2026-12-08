@@ -1,0 +1,31 @@
+# Original UCI files stay local; the small demo sample remains tracked.
+/data/
+/aps_failure_training_set.csv
+/aps_failure_test_set.csv
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local app and browser state
+.streamlit/secrets.toml
+.chrome-profile*/
+*.log
+
+# CSVs downloaded from the demo
+/aps_inspection_queue.csv
+/aps_scored_records.csv
+/aps_error_explorer.csv
+/inspection_budget_scenario.csv
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

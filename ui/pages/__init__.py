@@ -1,0 +1,1 @@
+"""Individual interactive dashboard pages."""

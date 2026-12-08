@@ -1,0 +1,18 @@
+{
+  "purpose": "Milestone 1 artifacts and model choice frozen before opening official test CSV",
+  "selected_model": "gradient_boosted_trees",
+  "thresholds": {
+    "logistic_regression": 0.327013306676129,
+    "gradient_boosted_trees": 0.33214459113983436,
+    "keras_mlp": 0.07455632090568542
+  },
+  "sha256": {
+    "data/aps_failure_training_set.csv": "bb484302e3a3a1c8ef5e1f0129c4dc7cbd58f350867f95b575461ca21ab6b9da",
+    "artifacts/metadata.json": "89c17b61732b99707ccc4a743f65276f4527c4672af715ead10891fbc66fc4b4",
+    "artifacts/split_indices.npz": "64bc3480cef9e210b46cbd023d8bd1115629c1d3f18f30ea414ba6a57be49ad2",
+    "artifacts/logistic_regression.joblib": "f39280ce535de30533cc2669fe4588373c664c34e99bf3d544bc11b7c2519571",
+    "artifacts/gradient_boosted_trees.joblib": "d17ef3fa11daf8a87c5895dd50794f5b9b4d456f3958dd7c2131e026cb353030",
+    "artifacts/keras_mlp.keras": "ec4851e22fa005524eefeaba6d0fc67cf0455c57ee28adbf1dd619d2b97b868e",
+    "artifacts/keras_mlp_preprocess.joblib": "957d41b3e95f16849ec3c1f68fc8b37e41eec21619acf33a0828cb766c2cfed9"
+  }
+}
